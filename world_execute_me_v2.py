@@ -21,7 +21,7 @@ from wem.song import Song
 from wem.story import LOGIN
 
 ROOT = Path(__file__).resolve().parent
-LYRICS = ROOT / "lyrics.vi.json"
+LYRICS = ROOT / "lyrics.en.json"
 AUDIO = ROOT / "world.execute(me).m4a"
 TRIGGER = "run world.exec"
 PROMPT = f"\x1b[1;32m{LOGIN}\x1b[0m:\x1b[1;34m~/world\x1b[0m$ "
